@@ -1,0 +1,19 @@
+ul {
+    li {
+
+        >div {
+            display: flex;
+        }
+
+        span {
+            width: 65px;
+            color: green;
+
+            &.correct {
+                width: fit-content;
+                color: #fff;
+                background-color: #5B0F00;
+            }
+        }
+    }
+}
